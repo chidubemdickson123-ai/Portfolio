@@ -1,83 +1,93 @@
 # Ejiekpe Dickson Chidubem
 
-**Full-Stack Software Developer | UI/UX Designer**
+**Full-Stack & Backend Software Developer | UI/UX Designer**
 
 Lagos State, Nigeria | +234 805 332 2926 | [chidubemdixon@gmail.com](mailto:chidubemdixon@gmail.com) | [portfolio-dickson5.vercel.app](https://portfolio-dickson5.vercel.app) | [github.com/chidubemdixon-ship-it](https://github.com/chidubemdixon-ship-it)
 
 ## PROFILE
 
-Full-stack software developer actively seeking a full-time role on a product engineering team. Builds complete web applications end to end with React, Next.js, Node.js, Express, and MongoDB, supported by nearly two years of UI/UX design experience that shapes clean, user-focused interfaces. Hands-on experience through developer internships at BuildLab Africa and CodeAlpha, including REST API design, authentication, database modelling, and production deployment on Vercel and Netlify.
+Full-stack and backend software developer actively seeking a full-time role on a product engineering team. Builds complete web applications end to end with TypeScript, Node.js, Express, PostgreSQL, MongoDB, React, and Next.js, backed by nearly two years of UI/UX design experience. Hands-on experience building SaaS backend infrastructure, payment integrations, RESTful APIs, authentication, and database schemas across InvoKit Pro, Remote Hustle, BuildLab Africa, and CodeAlpha.
 
 ## TECHNICAL SKILLS
 
-- Frontend: HTML, CSS, JavaScript (ES6+), React, Next.js, Vite, Responsive & Mobile-First Design
-- Backend: Node.js, Express.js, MongoDB & Mongoose, RESTful API Design, JWT Authentication, Role-Based Access Control, CORS
-- Design: Figma (Wireframing & Prototyping), Design Systems, User Flows, Visual Hierarchy, Usability Principles
-- Tools & Practices: Git & GitHub (Branching, Pull Requests, Code Reviews), Vercel, Netlify, Agile Workflows, AI-Assisted Development
+- **Backend & Databases:** Node.js, Express.js, TypeScript, PostgreSQL, MongoDB & Mongoose, RESTful API Design, Relational Schema & ERD Modeling, JWT Authentication, Role-Based Access Control (RBAC), Payment Gateway & Webhook Integration
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React, Next.js, Vite, Responsive & Mobile-First Design
+- **UI/UX Design:** Figma (Wireframing & Interactive Prototyping), Component Design Systems, User Flows, Visual Hierarchy, Usability Auditing
+- **Tools & Practices:** Git & GitHub (Branching, Pull Requests, Code Reviews), Vercel, Netlify, API Contract Documentation, Agile Workflows, AI-Assisted Development
 
 ## EXPERIENCE
 
-### Full Stack Engineer Intern — BuildLab Africa
+### Backend Engineer — InvoKit Pro
 
-*Remote, Lagos, Nigeria | October 2026 – Present*
+*Remote | December 2026 – Present*
+
+- Architect and develop core backend services, RESTful APIs, and relational database schemas for an invoicing and business management SaaS product, translating early product demos and specifications into scalable production systems
+- Audit early prototype builds to uncover architectural gaps, data validation requirements, and edge cases ahead of feature implementation
+- Collaborate with product and frontend contributors to define API contracts, authentication flows, and system reliability standards
+
+### Full-Stack Developer — Remote Hustle
+
+*Remote | November 2026 – Present*
+
+- Build backend services, secure Paystack payment verification endpoints, and webhook signature validation handlers in TypeScript, Node.js, Express, and PostgreSQL to process real-time transaction events reliably
+- Align frontend-backend API contracts with cross-functional teammates and author technical integration and environment setup documentation
+
+### Full-Stack Engineer Intern — BuildLab Africa
+
+*Remote (Lagos, Nigeria) | October 2026 – Present*
 
 - Build and maintain backend REST APIs and database integrations using Node.js, Express, and MongoDB
-- Design Entity-Relationship Diagrams (ERDs) to model and manage application data flow
+- Design Entity-Relationship Diagrams (ERDs) to model application data flows
 - Collaborate with team members through GitHub pull requests, code reviews, and agile workflows to ship features
 
 ### Frontend Developer Intern — CodeAlpha
 
 *Remote | October 2026 – November 2026*
 
-- Translated Figma designs and mockups into responsive, reusable React components
-- Integrated frontend interfaces with REST APIs to deliver fully functional web applications
-- Built a personal frontend portfolio using React and Next.js, deployed on Vercel
-- Collaborated with mentors to review code, meet deadlines, and ship tasks
+- Translated Figma designs into modular, reusable React components integrated with REST APIs
+- Built and deployed a personal React/Next.js portfolio on Vercel
 
-### User Interface Designer — GOMYCODE
+### User Interface Designer — GoMyCode
 
-*November 2024 – July 2026*
+*Lagos, Nigeria | November 2024 – July 2026*
 
-- Created high-fidelity Figma mockups, complex interface layouts, and component-based design systems
-- Applied HTML and CSS to build responsive interfaces and resolve layout issues
-- Applied design systems to real-world portfolio projects and documented them as design case studies
+- Created high-fidelity Figma mockups, component-based design systems, and responsive HTML/CSS layouts documented as end-to-end design case studies
 
 ## PROJECTS
 
-### Task Management App (PriorityPulse) — Full-Stack Web Application
+### PriorityPulse — Full-Stack Task Management Application
 
-*GoMyCode Bootcamp Final Project | React (Vite), Node.js, Express, MongoDB | September 2026*
+*React, Vite, Node.js, Express, MongoDB | September 2026*
 
-- Built a full-stack task management app with a React (Vite) frontend and an Express/MongoDB backend
-- Implemented JWT authentication with protected routes and role-based access (admin and standard user)
-- Designed the REST API layer (auth routes, user model, controllers) connected to MongoDB Atlas
-- Deployed to Vercel and Netlify, resolving cross-platform build and environment configuration issues
+- Engineered an end-to-end task management web app with JWT authentication, protected routes, role-based access control (admin and standard user)
+- Built REST API controllers connected to MongoDB Atlas
+- Deployed across Vercel and Netlify
 
 ### Hiring Operations Dashboard — Elevare Human Solutions
 
-*Client Project | Figma, React, Next.js | August 2026*
+*Figma, React, Next.js | August 2026*
 
-- Designed the onboarding experience in Figma, using low- and mid-fidelity wireframes to map user flow and reduce friction
-- Built UI components in React and Next.js, taking the design from wireframe to a working, responsive interface
-- Structured onboarding and core dashboard views for clarity and ease of use, with mobile-first layouts
+- Designed low- and mid-fidelity onboarding wireframes in Figma
+- Built a mobile-first React and Next.js interface structured to reduce user onboarding friction
 
 ### Threadly — Fashion Resale Shopping UI
 
-*UI/UX Design Project | Figma | September 2026*
+*Figma | September 2026*
 
-- Designed a mobile shopping app covering browse, category filtering, and product detail flows
-- Built interactive click-through prototypes to validate navigation and user flow
-- Designed empty-state and edge-case screens, including an out-of-stock state with a restock-notification flow
+- Designed a mobile shopping flow with interactive click-through prototypes
+- Covered browsing, category filtering, empty states, and out-of-stock restock notifications
 
-## EDUCATION
+## EDUCATION, CERTIFICATIONS & LANGUAGES
+
+### Education
 
 Mountain Top Secondary School — High School Diploma (S.S.C.E), 2026
 
-## CERTIFICATIONS
+### Certifications
 
 - Software Development Certification — GoMyCode (2026)
 - UX & UI Design Certification — GoMyCode (March 2025)
 
-## LANGUAGES
+### Languages
 
 English — Fluent
