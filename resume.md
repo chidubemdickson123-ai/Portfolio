@@ -1,77 +1,93 @@
 # Ejiekpe Dickson Chidubem
 
-### Full-Stack Software Developer
+**Full-Stack & Backend Software Developer | UI/UX Designer**
 
-Lagos State, Nigeria  |  +234 805 332 2926  |  [Chidubemdickson123@gmail.com](mailto:Chidubemdickson123@gmail.com)  |  [portfolio-dickson5.vercel.app](https://portfolio-dickson5.vercel.app)
+Lagos State, Nigeria | +234 805 332 2926 | [chidubemdixon@gmail.com](mailto:chidubemdixon@gmail.com) | [portfolio-dickson5.vercel.app](https://portfolio-dickson5.vercel.app) | [github.com/chidubemdixon-ship-it](https://github.com/chidubemdixon-ship-it)
 
----
+## PROFILE
 
-## Profile
+Full-stack and backend software developer actively seeking a full-time role on a product engineering team. Builds complete web applications end to end with TypeScript, Node.js, Express, PostgreSQL, MongoDB, React, and Next.js, backed by nearly two years of UI/UX design experience. Hands-on experience building SaaS backend infrastructure, payment integrations, RESTful APIs, authentication, and database schemas across InvoKit Pro, Remote Hustle, BuildLab Africa, and CodeAlpha.
 
-Full-stack software developer seeking an internship to contribute to and grow within a product engineering team. Builds complete web applications end to end — responsive React/Next.js frontends backed by Node.js, Express, and MongoDB APIs — informed by 2–3 years of UI/UX design experience that shapes clean, user-centred interfaces before a single line of code is written. Comfortable across the full workflow: wireframing and prototyping in Figma, implementing production-ready interfaces, building REST APIs and authentication, and managing deployment through Git, Vercel, and Netlify.
+## TECHNICAL SKILLS
 
----
+- **Backend & Databases:** Node.js, Express.js, TypeScript, PostgreSQL, MongoDB & Mongoose, RESTful API Design, Relational Schema & ERD Modeling, JWT Authentication, Role-Based Access Control (RBAC), Payment Gateway & Webhook Integration
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React, Next.js, Vite, Responsive & Mobile-First Design
+- **UI/UX Design:** Figma (Wireframing & Interactive Prototyping), Component Design Systems, User Flows, Visual Hierarchy, Usability Auditing
+- **Tools & Practices:** Git & GitHub (Branching, Pull Requests, Code Reviews), Vercel, Netlify, API Contract Documentation, Agile Workflows, AI-Assisted Development
 
-## Technical Skills
+## EXPERIENCE
 
-**Frontend**
-HTML, CSS, JavaScript, React, Next.js, Vite, responsive & mobile-first design
+### Backend Engineer — InvoKit Pro
 
-**Backend**
-Node.js, Express.js, MongoDB & Mongoose, RESTful API design, JWT authentication, CORS configuration
+*Remote | December 2026 – Present*
 
-**Design (2–3 years' experience)**
-Figma (low- to high-fidelity wireframing & prototyping), UI/UX principles, user flows, usability principles, visual hierarchy, typography, colour systems, design systems
+- Architect and develop core backend services, RESTful APIs, and relational database schemas for an invoicing and business management SaaS product, translating early product demos and specifications into scalable production systems
+- Audit early prototype builds to uncover architectural gaps, data validation requirements, and edge cases ahead of feature implementation
+- Collaborate with product and frontend contributors to define API contracts, authentication flows, and system reliability standards
 
-**Tools & Practices**
-Git & GitHub (branching, merge conflict resolution, collaborative workflows), deployment (Vercel, Netlify), environment configuration, component-based development, cross-functional collaboration
+### Full-Stack Developer — Remote Hustle
 
----
+*Remote | November 2026 – Present*
 
-## Project Experience
+- Build backend services, secure Paystack payment verification endpoints, and webhook signature validation handlers in TypeScript, Node.js, Express, and PostgreSQL to process real-time transaction events reliably
+- Align frontend-backend API contracts with cross-functional teammates and author technical integration and environment setup documentation
 
-### PriorityPulse — Task Management App (Full-Stack)
+### Full-Stack Engineer Intern — BuildLab Africa
 
-*GoMyCode Capstone Project — React (Vite), Node.js, Express, MongoDB | September 2026*
+*Remote (Lagos, Nigeria) | October 2026 – Present*
 
-- Built a full-stack task management application with a Vite/React frontend and an Express/MongoDB backend
-- Implemented JWT-based authentication with protected routes and role-based access (admin vs. standard user)
-- Designed the REST API layer — auth routes, user model, and controllers — connected to a MongoDB Atlas database
-- Configured and deployed the application to Vercel and Netlify, resolving cross-platform build and environment configuration issues
-- Managed the full Git/GitHub workflow, including branching and resolving merge conflicts, while maintaining a clean commit history
+- Build and maintain backend REST APIs and database integrations using Node.js, Express, and MongoDB
+- Design Entity-Relationship Diagrams (ERDs) to model application data flows
+- Collaborate with team members through GitHub pull requests, code reviews, and agile workflows to ship features
+
+### Frontend Developer Intern — CodeAlpha
+
+*Remote | October 2026 – November 2026*
+
+- Translated Figma designs into modular, reusable React components integrated with REST APIs
+- Built and deployed a personal React/Next.js portfolio on Vercel
+
+### User Interface Designer — GoMyCode
+
+*Lagos, Nigeria | November 2024 – July 2026*
+
+- Created high-fidelity Figma mockups, component-based design systems, and responsive HTML/CSS layouts documented as end-to-end design case studies
+
+## PROJECTS
+
+### PriorityPulse — Full-Stack Task Management Application
+
+*React, Vite, Node.js, Express, MongoDB | September 2026*
+
+- Engineered an end-to-end task management web app with JWT authentication, protected routes, role-based access control (admin and standard user)
+- Built REST API controllers connected to MongoDB Atlas
+- Deployed across Vercel and Netlify
 
 ### Hiring Operations Dashboard — Elevare Human Solutions
 
-*Client Project — Figma, React / Next.js | August 2026*
+*Figma, React, Next.js | August 2026*
 
-- Designed the onboarding experience in Figma, building low- and mid-fidelity wireframes to map user flow and reduce friction points before writing any code
-- Designed and implemented UI components in React and Next.js, from wireframe through to a functioning interface
-- Structured the onboarding flow and core dashboard views for clarity and ease of use, applying responsive, mobile-first layout principles throughout
+- Designed low- and mid-fidelity onboarding wireframes in Figma
+- Built a mobile-first React and Next.js interface structured to reduce user onboarding friction
 
 ### Threadly — Fashion Resale Shopping UI
 
-*UI/UX Design Project — Figma | September 2026*
+*Figma | September 2026*
 
-- Designed a mobile shopping app UI for a fashion resale marketplace, covering browse, category filtering, and product detail flows
-- Built interactive click-through prototypes in Figma to validate navigation and user flow
-- Designed empty-state and edge-case screens — including out-of-stock states with a restock-notification flow — to cover the full range of real user scenarios, not just the primary path
+- Designed a mobile shopping flow with interactive click-through prototypes
+- Covered browsing, category filtering, empty states, and out-of-stock restock notifications
 
----
+## EDUCATION, CERTIFICATIONS & LANGUAGES
 
-## Education
+### Education
 
-**Mountain Top Secondary School**
-West African Senior School Certificate Examination (WASSCE) — 2026
+Mountain Top Secondary School — High School Diploma (S.S.C.E), 2026
 
----
+### Certifications
 
-## Certifications
+- Software Development Certification — GoMyCode (2026)
+- UX & UI Design Certification — GoMyCode (March 2025)
 
-- **UX & UI Design** — Certificate of Completion, GoMyCode (March 2025)
-- **Software Development** — Certificate of Completion, GoMyCode (2026)
+### Languages
 
----
-
-## Languages
-
-- English — Proficient
+English — Fluent
